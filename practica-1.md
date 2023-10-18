@@ -33,7 +33,33 @@
 ![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/f42b6958-d9da-41e6-a631-d6a414b00e23)
 ![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/2c11ce96-2f71-43af-9318-b625d6428d20)
 ![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/e3fa45fd-d783-4416-9705-f1bec94157c3)
-
 ## Instalación de Lenguaje Python
 ### Instalación de Python
+#### 1.-Buscamos la pagina de Python o ingresamos a este link 
+https://www.python.org
+#### 2.-Daremos a esta pagina, donde buscaremos la opción de descargas, donde saldrá automáticamente la versión ultima para Windows
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/f857e325-26d2-4b5c-ac39-3f2e0424c08d)
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/76c85c02-66d0-4c5b-89fb-a0e1d3953fc9)
+#### 3.-Una vez seleccionado, la descarga empezara, daremos a "Install now" y cuando acabe cerramos 
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/20d5aa04-9d29-46da-a05b-68723f23b20c)
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/ff5e6c31-8fed-4d8a-b76f-d5a4ff762407)
+#### 4.-Para verificar que lo tenemos, buscamos en el buscador de Windows y seleccionamos lo siguiente saliendo así Python
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/f91ea752-1e79-4cf8-b5ca-83f5f6f45a53)
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/6cc496a3-be90-4959-b329-2992a6725ca5)
+
 ### Instalación de sublime text
+#### 1.-Buscamos la pagina de Python o ingresamos a este link 
+https://www.sublimetext.com/
+#### 2.-Donde nos saldrá lo siguiente, a lo cual iremos a descargas
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/8e791607-4a06-48be-89f8-1d2f4c12eb09)
+#### 3.-Seleccionaremos la versión para Windows y empezara la descarga 
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/d662c27f-a0cb-43f8-a3eb-96f3612d6581)
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/f088e2e7-2bbd-47a5-b92e-090632e0c9f6)
+#### 4.-Donde saldrá esto donde se procedería a seguir los pasos vistos en las imágenes
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/6850d7f7-7f73-4396-bdae-682f53030d55)
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/d51257fb-7ca9-404f-abb0-85640677f931)
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/91806268-271a-4d5e-aaf2-e56a8bc46a45)
+#### 5.-Al final de la instalación se dará a finalizar y para comprobar si está instalado, buscarlo en el buscador de Windows
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/3d1a0282-d360-4007-b893-508325ccb71a)
+#### 6.-Abrimos Sublime Text y verificamos que todo este para darle el uso deseado
+![image](https://github.com/Aldrin-Dux/Taller-0001/assets/147664340/28e2ecd9-e0eb-4945-80f6-4d8aafdf599f)
